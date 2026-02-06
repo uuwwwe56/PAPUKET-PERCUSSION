@@ -266,7 +266,18 @@
 }
 
 /* COLORS */
-.instagram { background: linear-gradient(45deg, #fd1d1d, #e1306c); }
-.facebook { background: #1877f2; }
-.tiktok { background: #000; }
-.whatsapp { background: #25d366; }
+.instagram {
+  background: linear-gradient(45deg, #fd1d1d, #e1306c);
+}
+.facebook {
+  background: #1877f2;
+}
+.tiktok {
+  background: #000;
+}
+.whatsapp {
+  background: #25d366;
+}
+.youtube {
+  background: linear-gradient(45deg, #ff0000, #cc0000);
+}
