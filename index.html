@@ -3,42 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <title>Papuket Percussion</title>
-    <link rel="icon" href="img/L_papuket.jpg" type="image/jpeg" class="img-top">
+    <link rel="icon" href="img/per.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Bootstrap 5 -->
+    <!-- Bootstrap -->
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
     />
 
-    <!-- AOS Animation -->
+    <!-- AOS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
 
-    <!-- Google Font -->
+    <!-- Font -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
       rel="stylesheet"
     />
 
-    <!-- ICON -->
-     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
     <link rel="stylesheet" href="style.css" />
   </head>
+
   <body>
     <!-- NAVBAR -->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
       <div class="container">
         <div class="logo">
-          <img
-            src="img/L_papuket.jpg"
-            class="img-top"
-            alt=""
-            width="50px"
-            height="50px"
-          />
+          <img src="img/L_papuket.jpg" class="img-top" width="50" height="50" />
           <p class="jud-P">PAPUKET PERCUSSION</p>
         </div>
+
         <button
           class="navbar-toggler"
           data-bs-toggle="collapse"
@@ -46,20 +46,13 @@
         >
           <span class="navbar-toggler-icon"></span>
         </button>
+
         <div class="collapse navbar-collapse" id="menu">
           <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link" href="#tentang">Tentang</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#kegiatan">Kegiatan</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#dokumentasi">Dokumentasi</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#kontak">kontak</a>
-            </li>
+            <li><a class="nav-link" href="#tentang">Tentang</a></li>
+            <li><a class="nav-link" href="#kegiatan">Kegiatan</a></li>
+            <li><a class="nav-link" href="#dokumentasi">Dokumentasi</a></li>
+            <li><a class="nav-link" href="#kontak">Kontak</a></li>
           </ul>
         </div>
       </div>
@@ -75,62 +68,71 @@
     </div>
 
     <!-- ABOUT -->
- <section id="tentang" class="section-padding">
-  <div class="container">
-    <div class="row align-items-center">
+    <section id="tentang" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center">
+          <div
+            class="col-md-6 text-center text-md-start"
+            data-aos="fade-right"
+            data-aos-duration="1000"
+          >
+            <h2 class="fw-bold text-red mb-3" data-aos="fade-up">
+              Tentang Kami
+            </h2>
+            <p class="mt-3">
+              PAPUKET PERCUSSION merupakan sebuah ekstrakulikuler musik yg
+              memainkan beberapa arasemen dan lagu dengan menggunakan sejumlah
+              kombinasi alat alat sederhana secara bersamaan dan sebuah
+              organisasi ekstrakulikuler untuk mengembangkan kreatifitas siswa
+              dan siswi SMAN 2 CIANJUR juga menjadi wadah untuk bersosialisasi
+              dan meningkatkan rasa solidaritas antara satu siswa dan siswa yang
+              lainnnya.
+            </p>
+          </div>
 
-      <!-- TEXT -->
-      <div class="col-md-6 text-center text-md-start" data-aos="fade-right">
-        <h2 class="fw-bold text-red mb-3">Tentang Kami</h2>
-        <p class="mt-3">
-          PAPUKET PERCUSSION merupakan sebuah ekstrakulikuler musik yg
-          memainkan beberapa arasemen dan lagu dengan menggunakan sejumlah
-          kombinasi alat alat sederhana secara bersamaan dan sebuah
-          organisasi ekstrakulikuler untuk mengembangkan kreatifitas siswa
-          dan siswi SMAN 2 CIANJUR juga menjadi wadah untuk bersosialisasi
-          dan meningkatkan rasa solidaritas antara satu siswa dan siswa yang
-          lainnnya.
-        </p>
+          <div
+            class="col-md-6 text-center"
+            data-aos="fade-left"
+            data-aos-delay="200"
+          >
+            <img src="img/r.jpeg" class="img-fluid rounded shadow" />
+          </div>
+        </div>
       </div>
+    </section>
 
-      <!-- IMAGE -->
-      <div class="col-md-6 text-center" data-aos="fade-left">
-        <img src="img/r.jpeg" class="img-fluid rounded shadow" alt="Papuket Percussion" />
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-    <!-- ACTIVITY -->
+    <!-- KEGIATAN -->
     <section id="kegiatan" class="section-padding bg-dark">
       <div class="container-fluid mt-2 mb-5">
-        <div class="text-center mb-5" data-aos="fade-up">
-          <h2 class="fw-bold text-white">Kegiatan Utama</h2>
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-white" data-aos="fade-up">Kegiatan Utama</h2>
         </div>
+
         <div class="row g-4">
-          <div class="col-md-3" data-aos="zoom-in">
+          <div class="col-md-3" data-aos="zoom-up" data-aos-delay="0">
             <div class="card card-custom p-4 text-center">
-              <h5 class="fw-bold">Latihan Rutin</h5>
+              <h5>Latihan Rutin</h5>
               <p>Membangun teknik & disiplin.</p>
             </div>
           </div>
-          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+
+          <div class="col-md-3" data-aos="zoom-up" data-aos-delay="150">
             <div class="card card-custom p-4 text-center">
-              <h5 class="fw-bold">Event</h5>
+              <h5>Event</h5>
               <p>Pentas & acara besar.</p>
             </div>
           </div>
-          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+
+          <div class="col-md-3" data-aos="zoom-up" data-aos-delay="300">
             <div class="card card-custom p-4 text-center">
-              <h5 class="fw-bold">Kompetisi</h5>
+              <h5>Kompetisi</h5>
               <p>Lomba & festival.</p>
             </div>
           </div>
-          <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+
+          <div class="col-md-3" data-aos="zoom-up" data-aos-delay="450">
             <div class="card card-custom p-4 text-center">
-              <h5 class="fw-bold">Kolaborasi</h5>
+              <h5>Kolaborasi</h5>
               <p>Kerja tim lintas komunitas.</p>
             </div>
           </div>
@@ -138,181 +140,112 @@
       </div>
     </section>
 
+    <!-- DOKUMENTASI -->
     <section id="dokumentasi" class="py-5 bg-dark">
-      <section class="py-5">
-        <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="fw-bold text-light">Dokumentasi Video</h2>
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold text-light" data-aos="fade-up">
+            Dokumentasi Video
+          </h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4" data-aos="fade-up">
+            <video class="w-100 rounded" controls>
+              <source src="img/take1.mp4" />
+            </video>
           </div>
 
-          <div class="row g-4">
-            <div class="col-md-4">
-              <div class="video-card">
-                <div class="ratio ratio-16x9">
-                 <video class="video-player" controls>
-                   <source src="img/take1.mp4" type="video/mp4">
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="video-card">
-                <div class="ratio ratio-16x9">
-                  <video class="video-player" controls>
-                   <source src="img/kanira.mp4" type="video/mp4">
-                </div>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="video-card">
-                <div class="ratio ratio-16x9">
-                 <video class="video-player" controls>
-                   <source src="img/citymal_perkusi.mp4" type="video/mp4">
-                </div>
-              </div>
-            </div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+            <video class="w-100 rounded" controls>
+              <source src="img/kanira.mp4" />
+            </video>
+          </div>
+
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="400">
+            <video class="w-100 rounded" controls>
+              <source src="img/citymal_perkusi.mp4" />
+            </video>
           </div>
         </div>
-      </section>
 
-      <!-- PHOTO DOCUMENTATION -->
-      <section class="py-5 bg-dark">
-        <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="fw-bold text-light">Dokumentasi Foto</h2>
+        <div class="text-center mt-5 mb-4">
+          <h2 class="fw-bold text-light" data-aos="fade-up">
+            Dokumentasi Foto
+          </h2>
+        </div>
+
+        <div class="row g-3 photo-gallery">
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="0">
+            <img src="img/d1.jpeg" class="img-fluid" />
           </div>
-
-          <div class="row g-3 photo-gallery">
-            <div class="col-md-4">
-              <img
-                src="img/d1.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/h1.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/d3.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/h2.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/h4.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/h3.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/d2.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/d4.jpeg"
-                class="img-fluid"
-              />
-            </div>
-            <div class="col-md-4">
-              <img
-                src="img/h5.jpeg"
-                class="img-fluid"
-              />
-            </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+            <img src="img/h1.jpeg" class="img-fluid" />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+            <img src="img/d3.jpeg" class="img-fluid" />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+            <img src="img/h2.jpeg" class="img-fluid" />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+            <img src="img/h4.jpeg" class="img-fluid" />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+            <img src="img/h3.jpeg" class="img-fluid" />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="600">
+            <img src="img/d2.jpeg" class="img-fluid" />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="700">
+            <img src="img/d4.jpeg" class="img-fluid" />
+          </div>
+          <div class="col-md-4" data-aos="zoom-in" data-aos-delay="800">
+            <img src="img/h5.jpeg" class="img-fluid" />
           </div>
         </div>
-      </section>
+      </div>
     </section>
 
-   <!-- CONTACT / FOOTER -->
-<section id="kontak" class="py-5 bg-light">
-  <div class="container">
-    <h2 class="text-center fw-bold text-uppercase mb-5">Contact</h2>
+    <!-- CONTACT -->
+    <section id="kontak" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5" data-aos="fade-up">Contact</h2>
 
-    <div class="row g-4 align-items-stretch">
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right">
+            <iframe
+              class="w-100 rounded"
+              height="350"
+              src="https://www.google.com/maps?q=sman+2+cianjur&output=embed"
+            >
+            </iframe>
+          </div>
 
-      <!-- MAP -->
-      <div class="col-lg-6">
-        <div class="contact-card h-100">
-          <h4 class="text-center mb-4 fw-semibold">📍 Lokasi Kami</h4>
-          <div class="ratio ratio-16x9 rounded overflow-hidden">
-           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.5499450263624!2d107.119997374303!3d-6.824459293173334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68525ed6ce5001%3A0x7d1d69e9562a63c7!2sSMA%20Negeri%202%20Cianjur!5e0!3m2!1sid!2sid!4v1770341730708!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="d-grid gap-3">
+              <a href="https://www.instagram.com/papuket.percussion/" class="btn social-btn instagram">Instagram</a>
+              <a href="https://www.tiktok.com/@papuketpercussion6?lang=en" class="btn social-btn tiktok">TikTok</a>
+              <a href="https://wa.me/082116505022" class="btn social-btn whatsapp">WhatsApp</a>
+              <a href="https://www.youtube.com/@papuketpercussion9590" class="btn social-btn youtube">Youtube</a>
+            </div>
           </div>
         </div>
       </div>
-
-      <!-- SOCIAL -->
-      <div class="col-lg-6">
-        <div class="contact-card h-100">
-          <h4 class="text-center mb-4 mt-4 fw-semibold">📱 Ikuti & Hubungi Kami</h4>
-
-          <div class="d-grid gap-3">
-            <a href="https://www.instagram.com/papuket.percussion/" class="btn social-btn instagram">
-              <i class="bi bi-instagram me-2"></i> Instagram
-            </a>
-
-            <a href="https://www.tiktok.com/@papuketpercussion6?lang=en" class="btn social-btn tiktok">
-              <i class="bi bi-tiktok me-2"></i> TikTok
-            </a>
-
-            <a href="https://wa.me/082116505022" class="btn social-btn whatsapp">
-              <i class="bi bi-whatsapp me-2"></i> WhatsApp
-            </a>
-
-            <a href="https://www.youtube.com/@papuketpercussion9590" class="btn social-btn youtube">
-              <i class="bi bi-youtube me-2"></i> Youtube
-            </a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-
-    
+    </section>
 
     <!-- JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
     <script>
       AOS.init({
         duration: 1000,
-        once: true,
+        once: false, // 🔥 ini kuncinya
+        mirror: true, // 🔥 animasi balik saat scroll ke atas
+        offset: 120,
+        easing: "ease-in-out",
       });
     </script>
-    <script>
-  const videos = document.querySelectorAll('.video-player');
-
-  videos.forEach(video => {
-    video.addEventListener('play', () => {
-      videos.forEach(otherVideo => {
-        if (otherVideo !== video) {
-          otherVideo.pause();
-        }
-      });
-    });
-  });
-</script>
-
   </body>
 </html>
